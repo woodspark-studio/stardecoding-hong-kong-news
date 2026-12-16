@@ -1561,6 +1561,9 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
 
 
 
+
+
+
 <!-- stardecoding-share-tracking:start -->
 <style data-stardecoding-share>
 .share-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px;font-family:var(--sans)}
@@ -1733,6 +1736,19 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
   }
   function openDeepLink(){
     var hash = location.hash.replace(/^#/,"").split("/").filter(Boolean);
+    var first = (hash[0] || "").toLowerCase();
+    var monthlySlug = first.replace(/-monthly$/,"");
+    var isSign = SIGNS.some(function(s){ return s[0] === first; });
+    var isMonthlySign = /-monthly$/.test(first) && SIGNS.some(function(s){ return s[0] === monthlySlug; });
+    if (!params.get("tab") && (isSign || isMonthlySign || first === "monthly")) {
+      window.stardecodingTrack("deep_link_open",{
+        tab:"astro",
+        mode:isMonthlySign || first === "monthly" ? "monthly" : "daily",
+        sign:isMonthlySign ? monthlySlug : (isSign ? first : "")
+      });
+      setTimeout(enhanceSigns, 80);
+      return;
+    }
     var tab = params.get("tab") || hash[0] || "";
     var mode = params.get("mode") || hash[1] || "daily";
     var sign = (params.get("sign") || hash[2] || "").toLowerCase();

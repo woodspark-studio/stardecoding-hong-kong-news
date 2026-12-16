@@ -827,7 +827,7 @@ var SIGN_SLUGS = ["aries","taurus","gemini","cancer","leo","virgo","libra","scor
    填入 GA4 評估 ID（格式 G-XXXXXXXXXX）即開始收集 page_view／share_click／
    sign_view／top3_download 事件，並以 traffic_source 分渠道；未填 ID 時
    事件只會排入 dataLayer，唔會載入任何外部追蹤程式。 */
-var GA4_ID = "";
+var GA4_ID = "G-3JVR56T4TP";
 window.dataLayer = window.dataLayer || [];
 function detectTrafficSource(){
   try{
@@ -860,7 +860,7 @@ if(GA4_ID){
   document.head.appendChild(gaScript);
   window.gtag = function(){ window.dataLayer.push(arguments); };
   window.gtag("js", new Date());
-  window.gtag("config", GA4_ID, {traffic_source:TRAFFIC_SOURCE});
+  window.gtag("config", GA4_ID, {send_page_view:false, traffic_source:TRAFFIC_SOURCE});
 }
 
 function shareUrl(slug, channel, monthly){
@@ -1558,6 +1558,9 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
 
 
 
+
+
+
 <!-- stardecoding-share-tracking:start -->
 <style data-stardecoding-share>
 .share-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px;font-family:var(--sans)}
@@ -1614,12 +1617,6 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
       }
     } catch(e) {}
   };
-  window.stardecodingTrack("page_view", {
-    utm_source: params.get("utm_source") || "",
-    utm_medium: params.get("utm_medium") || "",
-    utm_campaign: params.get("utm_campaign") || "",
-    referrer: document.referrer || ""
-  });
 
   function editionDate(){
     var m = document.title.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);

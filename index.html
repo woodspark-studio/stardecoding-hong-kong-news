@@ -314,17 +314,8 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 
-/* 10-item editions: detailed first five, concise last five */
-.grouphead{display:flex;align-items:baseline;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;margin:22px 0 0;padding:11px 14px;background:var(--card);border-top:3px solid var(--accent)}
-.grouphead h3{margin:0;font-size:21px;letter-spacing:.1em;color:var(--accent)}
-.grouphead span{font-family:var(--sans);font-size:12.5px;color:var(--muted);letter-spacing:.03em}
-.grouphead + .story{border-top:1px solid var(--thin);margin-top:8px}
-.tier{display:inline-block;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.18em;color:var(--accent);border:1px solid var(--accent);padding:2px 8px 2px 10px;margin-bottom:7px}
-.story.compact{padding:13px 2px}
-.story.compact h3{font-size:19px}
-.story.compact p{font-size:14.5px}
 .story .heat{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.65}
-@media(max-width:640px){.story.compact h3{font-size:17.5px}.grouphead h3{font-size:19px}.tabs .tab-suffix{display:block}.tabs button[data-tab="threads"]{flex-direction:column;gap:1px}}
+@media(max-width:640px){.tabs .tab-suffix{display:block}.tabs button[data-tab="threads"]{flex-direction:column;gap:1px}}
 </style>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ba4cf43479c34a36bdc837f67c18affb"}'></script>
 </head>
@@ -373,7 +364,7 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
   </nav>
 
   <main id="listView">
-    <div class="sectionhead"><h2 id="secTitle">港聞</h2><span id="secSub">本港十則 · 頭五則按重要程度詳細報道，後五則精簡</span></div>
+    <div class="sectionhead"><h2 id="secTitle">港聞</h2><span id="secSub">本港十則</span></div>
     <div class="rule"></div>
     <div id="stories"></div>
     <section id="skyView" style="display:none"></section>
@@ -387,7 +378,7 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
 
   <footer>
     每日新聞小報 · <span lang="en">Stardecoding Hong Kong News</span> · 2026年12月16日（星期三）<br>
-    新聞整合自各來源公開報道，原文連結保留於每則詳細頁底部以便查證；圖片說明已標明現場相或活動公布現場相性質。Threads熱門帖文版為帖文摘要整理，按熱度及香港相關性排列，原帖連結同樣在詳細頁底部。<br>
+    新聞整合自各來源公開報道，原文連結保留於每則頁面底部以便查證；圖片說明已標明現場相或活動公布現場相性質。Threads熱門帖文版為帖文摘要整理，原帖連結同樣在每則頁面底部。<br>
     天氣來源：香港天文台；農曆、干支與星象見「天氣 · 天象」版。<br>十二星座運勢版分當日運勢（2026年12月16日）與每月運勢（2026年12月1日至12月31日），每月運勢以上升星座配合整宮制解讀，個人運勢請以個人星盤為準；八字運勢版按日主分類，個人運勢請以個人命盤的喜用神為準。
   </footer>
 </div>
@@ -951,20 +942,21 @@ var STORIES = {
    ]
   },
   {
-   "t": "本週巨蟹座運勢：家庭、工作、感情界線成課題",
-   "who": "V @tarot_from_heart",
-   "when": "2026年12月16日 04:16",
-   "url": "https://www.threads.com/@tarot_from_heart/post/Dg-3YOmE-aB",
-   "heat": "互動（查詢時）：112 讚好 · 12 回覆 · 2 轉發｜點解熱門：星座運勢題材與本報讀者群高度相關，界線課題易引起共鳴。",
-   "sum": "占卜帳戶 V 分享12月14日至20日巨蟹座本週運勢，指理想與現實的落差、家庭觀念，以及家庭、工作與感情之間的界線，是巨蟹座本週的課題。",
+   "t": "為求女友原諒硬食最辣米線　男友身體不適匆匆離場",
+   "who": "cyy @a1cyyyy",
+   "when": "2026年12月15日 19:34",
+   "url": "https://www.threads.com/@a1cyyyy/post/Dg_plPbEXzx",
+   "heat": "互動（查詢時）：2,546 讚好｜點解熱門：本地餐廳見聞結合情侶吵架、食辣挑戰與尷尬結局，情節具畫面感。",
+   "sum": "一名食客在雲桂香目睹一對情侶鬧彆扭，女方要求男友吃完一碗最辣米線才肯原諒他。男友明知自己吃不慣辣，仍勉強進食，結果身體明顯不適，兩人匆匆付款離開。",
    "body": [
-    "V 今晨在 Threads 發布本週巨蟹座運勢（12月14日至20日），指出巨蟹座本週或會感到理想與現實之間的落差，需要調整期望，踏實面對眼前的安排。",
-    "帖文同時提到家庭觀念與界線課題：如何在家庭、工作與感情之間劃清界線、避免過度付出，是巨蟹座本週值得思考的方向。星座運勢帖文與本報讀者興趣高度相關，故列入今日熱門；運勢內容屬帖主觀點，僅供參考。"
+    "帖主 cyy 分享在米線店雲桂香的見聞：鄰座一對情侶正鬧彆扭，女方提出條件，要男友吃完整碗最辣的米線，才肯原諒他。男友似乎並不擅長吃辣，卻為了求和硬著頭皮照做。",
+    "勉強進食之下，男友很快顯得身體不適，場面變得尷尬，兩人最後匆匆付款離開，連米線也沒有吃完。帖主以此提醒：不能吃辣便不要勉強，逞強只會令自己受罪，事情也未必能就此解決。",
+    "這則帖文把本地餐廳日常、情侶爭執與食辣挑戰串連起來，情節有起有落、畫面感強，查詢時已累積2,546個讚好，成為今日熱門帖文之一。內容屬帖主的現場見聞分享。"
    ],
    "pts": [
-    "12月14日至20日巨蟹座運勢：理想與現實落差。",
-    "家庭、工作、感情界線成課題。",
-    "查詢時112讚好、12回覆。"
+    "女方要求男友吃完最辣米線才肯原諒。",
+    "男友吃不慣辣仍勉強進食，身體不適，兩人匆匆付款離開。",
+    "查詢時2,546讚好；不能吃辣便不要勉強。"
    ]
   },
   {
@@ -1013,21 +1005,6 @@ var STORIES = {
    ]
   },
   {
-   "t": "白羊座自嘲戀愛模式",
-   "who": "yaulingbitch @yaulingbitch",
-   "when": "2026年12月15日 17:13",
-   "url": "https://www.threads.com/@yaulingbitch/post/Dg_ZWu9EwTV",
-   "heat": "互動（查詢時）：36 讚好｜點解熱門：星座自嘲易引起同星座讀者共鳴。",
-   "sum": "一名白羊座網民自嘲自己的戀愛模式，引起同星座讀者共鳴，查詢時36讚好。內容屬個人感受，並非所有白羊座必然如此。",
-   "body": [
-    "帖主以自嘲方式分享白羊座的戀愛模式，語氣幽默，吸引同星座讀者對號入座，查詢時36讚好。須留意這屬個人感受分享，並非所有白羊座必然如此。"
-   ],
-   "pts": [
-    "白羊座自嘲戀愛模式，查詢時36讚好。",
-    "屬個人感受，非所有白羊座必然。"
-   ]
-  },
-  {
    "t": "30歲愈來愈抗拒返工　自由工作又怕收入不穩",
    "who": "Shirishiri58 @kyouka_gazchan",
    "when": "2026年12月15日 20:48",
@@ -1040,6 +1017,21 @@ var STORIES = {
    "pts": [
     "30歲抗拒返工，自由工作怕收入不穩。",
     "工作倦怠題材，查詢時35讚好。"
+   ]
+  },
+  {
+   "t": "忙碌城市中的慢生活　香港街景相集引共鳴",
+   "who": "Faye🐨 @thamyuitfaye",
+   "when": "2026年12月15日 20:59",
+   "url": "https://www.threads.com/@thamyuitfaye/post/Dg-Fc0QlF0z",
+   "heat": "互動（查詢時）：72 讚好 · 3 回覆｜點解熱門：香港日常街景配合慢生活，貼近本地讀者。",
+   "sum": "Faye 分享多張香港街景照片及短片，以慢活角度記錄繁忙城市的日常，呈現2026年的香港，引起本地讀者共鳴，查詢時72讚好。",
+   "body": [
+    "帖主 Faye 上載多張香港街景照片及短片，記錄這座繁忙城市的日常面貌。她以「慢生活」的角度觀看街景，在急促節奏之中捕捉屬於2026年香港的片刻，重點在視覺氛圍與本地共鳴。查詢時帖文有72個讚好及3則回覆。"
+   ],
+   "pts": [
+    "多張香港街景照片及短片，以慢活角度記錄城市日常。",
+    "查詢時72讚好、3回覆。"
    ]
   }
  ]
@@ -1750,20 +1742,17 @@ function renderList(){
     stories.innerHTML=""; sky.style.display="block"; sky.innerHTML=SKY_HTML; return;
   }
   sky.style.display="none";
-  var titles={hk:["港聞","本港十則 · 頭五則按重要程度詳細報道，後五則精簡"],int:["國際新聞","國際十則 · 頭五則按重要程度詳細報道，後五則精簡"],threads:["Threads熱門帖文","今日十則 · 按熱度及香港相關性排列"]};
+  var titles={hk:["港聞","本港十則"],int:["國際新聞","國際十則"],threads:["Threads熱門帖文","今日十則"]};
   document.getElementById("secTitle").textContent = titles[currentTab][0];
   document.getElementById("secSub").textContent = titles[currentTab][1];
-  var intro = currentTab==="threads" ? '<p class="note">以下十則按熱度及香港相關性排列（12月15日至16日，互動數字為查詢時顯示）；頭五則詳細摘要，後五則精簡。按標題在小報內睇詳細，Threads 原帖連結在每則詳細頁底部。</p>' : '';
+  var intro = currentTab==="threads" ? '<p class="note">12月15日至16日的帖文，互動數字為查詢時顯示。按標題在小報內閱讀，Threads 原帖連結在每則頁面底部。</p>' : '';
   stories.innerHTML = intro + STORIES[currentTab].map(function(s,i){
-    var meta = s.who ? '<span class="who">'+s.who+'</span><span class="meta"> · '+s.when+'（香港時間）· 按入睇詳細 →</span>'
-                     : '<span class="meta">來源：'+s.src+' · 按入睇詳細報道 →</span>';
+    var meta = s.who ? '<span class="who">'+s.who+'</span><span class="meta"> · '+s.when+'（香港時間）· 按入閱讀 →</span>'
+                     : '<span class="meta">來源：'+s.src+' · 按入閱讀 →</span>';
     if(s.heat) meta += '<span class="heat">'+s.heat+'</span>';
     var img = s.img ? '<img src="'+s.img+'" alt="'+s.cap+'" loading="lazy">' : '';
-    var head = '';
-    if(i===0) head = '<div class="grouphead"><h3>頭五則 · 詳細</h3><span>'+(currentTab==="threads"?'按熱度及香港相關性排列':'按重要程度排列')+'</span></div>';
-    if(i===5) head = '<div class="grouphead"><h3>後五則 · 精簡</h3><span>精簡報道 · 按入睇重點</span></div>';
-    return head + '<button class="story'+(s.img?'':' noimg')+(i>=5?' compact':'')+'" data-i="'+i+'"><span class="no">'+(i+1)+'.</span>'
-      +'<span><span class="tier">'+(i<5?'詳細':'精簡')+'</span><h3>'+s.t+'</h3><p>'+s.sum+'</p>'+meta+'</span>'+img+'</button>';
+    return '<button class="story'+(s.img?'':' noimg')+'" data-i="'+i+'"><span class="no">'+(i+1)+'.</span>'
+      +'<span><h3>'+s.t+'</h3><p>'+s.sum+'</p>'+meta+'</span>'+img+'</button>';
   }).join("");
   Array.prototype.forEach.call(stories.querySelectorAll(".story"),function(b){
     b.addEventListener("click",function(){ openStory(currentTab, +b.dataset.i); });
@@ -1781,7 +1770,7 @@ function openStory(tab,i){
   var nextStory = i+1<STORIES[tab].length ? STORIES[tab][i+1] : null;
   detailView.innerHTML =
     '<button class="back" id="backBtn">← 返回'+labels[tab][0]+'</button>'
-    +'<div class="kicker">'+labels[tab][1]+' · 第 '+(i+1)+' 則 · '+(i<5?(tab==="threads"?'詳細摘要':'詳細報道'):(tab==="threads"?'精簡摘要':'精簡報道'))+' · 2026年12月16日</div>'
+    +'<div class="kicker">'+labels[tab][1]+' · 第 '+(i+1)+' 則 · 2026年12月16日</div>'
     +'<h2>'+s.t+'</h2><p class="dek">'+s.sum+'</p>'
     +(s.who?'<p class="note" style="font-size:13.5px">帖文帳戶：<b>'+s.who+'</b> · 發布時間：'+s.when+'（香港時間）'+(s.heat?'<br>'+s.heat:'')+'</p>':'<p class="note" style="font-size:13.5px">日期：'+s.when+'</p>')
     +figure

@@ -1551,6 +1551,9 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
 
 
 
+
+
+
 <!-- stardecoding-share-tracking:start -->
 <style data-stardecoding-share>
 .share-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px;font-family:var(--sans)}
@@ -1667,13 +1670,18 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
     var label = mode === "monthly" ? "每月運勢" : editionDate()+"運勢";
     wa.href = "https://wa.me/?text=" + encodeURIComponent(name+"｜"+label+"\n"+signUrl(slug,mode,"whatsapp"));
     wa.addEventListener("click",function(){ window.stardecodingTrack("share_click",{sign:slug,mode:mode,method:"whatsapp"}); });
+    var th = document.createElement("a");
+    th.className="share-btn threads"; th.textContent="Threads 分享";
+    th.target="_blank"; th.rel="noopener";
+    th.href = "https://www.threads.com/intent/post?text=" + encodeURIComponent(name+"｜"+label+"\n"+signUrl(slug,mode,"threads"));
+    th.addEventListener("click",function(){ window.stardecodingTrack("share_click",{sign:slug,mode:mode,method:"threads"}); });
     var copy = document.createElement("button");
     copy.type="button"; copy.className="share-btn"; copy.textContent="複製直達連結";
     copy.addEventListener("click",function(){
       copyText(signUrl(slug,mode,"copy_link")).then(function(){ toast("直達連結已複製"); });
       window.stardecodingTrack("share_click",{sign:slug,mode:mode,method:"copy_link"});
     });
-    row.appendChild(share); row.appendChild(wa); row.appendChild(copy);
+    row.appendChild(share); row.appendChild(wa); row.appendChild(th); row.appendChild(copy);
     container.appendChild(row);
   }
   function enhanceSigns(){

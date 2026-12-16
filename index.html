@@ -1650,8 +1650,8 @@ b.addEventListener("click",function(){ baziMode=b.dataset.bmode; renderBazi();})
 var BOOK_CATS = [
 {title:"個人運勢",note:"",items:[
  {n:"個人流年運勢",hkd:"HKD 680",
-  contents:["年度主題與整體走向","事業與財富","感情與人際（桃花、婚姻、家庭）","健康與生活","重要月份與趨吉避凶建議"],
-  addon:"流年逐月詳細運勢",url:"https://calendar.app.google/gbNg8NeuZ8Cp1kup9"}
+  contents:["年度主題與整體走向","流年逐月詳細運勢","事業與財富","感情與人際（桃花、婚姻、家庭）","健康與生活","重要月份與趨吉避凶建議"],
+  url:"https://calendar.app.google/gbNg8NeuZ8Cp1kup9"}
 ]},
 {title:"個人諮詢",note:"",items:[
  {n:"感情諮詢（單身）",hkd:"HKD 680",
@@ -1690,7 +1690,7 @@ html += BOOK_CATS.map(function(cat){
     +'<span><h3>'+b.n+'</h3>'
     +'<p class="contents-lab">諮詢內容</p>'
     +'<ul>'+b.contents.map(function(c){return '<li>'+c+'</li>'}).join("")+'</ul>'
-    +'<p class="addon"><b>加購（HKD 280）：</b>'+b.addon+'</p></span>'
+    +(b.addon?'<p class="addon"><b>加購（HKD 280）：</b>'+b.addon+'</p>':'')+'</span>'
     +'<span class="book-price"><span class="amt">'+b.hkd+'</span>'
     +'<div class="dur">90 分鐘<br>彈性錄音諮詢</div>'
     +'<a class="book-btn" href="'+b.url+'" target="_blank" rel="noopener" aria-label="預約'+b.n+'，'+b.hkd+'">立即預約 →</a></span></article>';

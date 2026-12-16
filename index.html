@@ -6,6 +6,26 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>每日新聞小報 Stardecoding Hong Kong News · 2026年12月16日</title>
+<meta name="description" content="月亮全日在雙魚座，與天蠍座金星三分、與處女座火星對分。每朝7:30更新港聞、國際新聞、香港天氣、天象、十二星座當日／每月運勢同八字運勢，3分鐘睇晒今日香港同你今日嘅運勢。" data-stardecoding-share>
+<meta name="theme-color" content="#005f73" data-stardecoding-share>
+<link rel="canonical" href="https://stardecoding.woodspark-studio.com/" data-stardecoding-share>
+<meta property="og:type" content="website" data-stardecoding-share>
+<meta property="og:site_name" content="Stardecoding Hong Kong News" data-stardecoding-share>
+<meta property="og:locale" content="zh_HK" data-stardecoding-share>
+<meta property="og:title" content="2026年12月16日｜今日最受影響三星座：雙魚座、處女座、天蠍座｜Stardecoding Hong Kong News" data-stardecoding-share>
+<meta property="og:description" content="月亮全日在雙魚座，與天蠍座金星三分、與處女座火星對分。每朝7:30更新港聞、國際新聞、香港天氣、天象、十二星座當日／每月運勢同八字運勢，3分鐘睇晒今日香港同你今日嘅運勢。" data-stardecoding-share>
+<meta property="og:url" content="https://stardecoding.woodspark-studio.com/" data-stardecoding-share>
+<meta property="og:image" content="https://stardecoding.woodspark-studio.com/share-card.jpg?v=20261216" data-stardecoding-share>
+<meta property="og:image:secure_url" content="https://stardecoding.woodspark-studio.com/share-card.jpg?v=20261216" data-stardecoding-share>
+<meta property="og:image:type" content="image/jpeg" data-stardecoding-share>
+<meta property="og:image:width" content="1200" data-stardecoding-share>
+<meta property="og:image:height" content="630" data-stardecoding-share>
+<meta property="og:image:alt" content="2026年12月16日｜今日最受影響三星座：雙魚座、處女座、天蠍座｜Stardecoding Hong Kong News" data-stardecoding-share>
+<meta name="twitter:card" content="summary_large_image" data-stardecoding-share>
+<meta name="twitter:title" content="2026年12月16日｜今日最受影響三星座：雙魚座、處女座、天蠍座｜Stardecoding Hong Kong News" data-stardecoding-share>
+<meta name="twitter:description" content="月亮全日在雙魚座，與天蠍座金星三分、與處女座火星對分。每朝7:30更新港聞、國際新聞、香港天氣、天象、十二星座當日／每月運勢同八字運勢，3分鐘睇晒今日香港同你今日嘅運勢。" data-stardecoding-share>
+<meta name="twitter:image" content="https://stardecoding.woodspark-studio.com/share-card.jpg?v=20261216" data-stardecoding-share>
+<!-- 分享預覽（Threads／WhatsApp／IG）：封面圖、標題、簡介 -->
 <style>
 :root{
   --paper:#ffffff; --paper2:#dce6ec; --card:#e8eef2; --ink:#1e2a30; --muted:#4d6472;
@@ -260,6 +280,34 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
   .moon{font-size:27px;white-space:nowrap;margin-top:4px}
   .subtabs button{font-size:16px}
 }
+/* share + deep links + top3 */
+.daily-sign.target{background:var(--card);outline:2px solid var(--accent);outline-offset:-2px;padding-left:12px;padding-right:12px}
+.share-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px;font-family:var(--sans)}
+.share-row .share-lab{font-size:13.5px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.share-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border:1.5px solid var(--accent);
+  background:var(--paper);color:var(--accent);font-family:var(--sans);font-size:14px;font-weight:700;
+  text-decoration:none;border-radius:999px;cursor:pointer}
+.share-btn:active{background:var(--accent);color:var(--on-accent)}
+.share-btn .soc-icon{width:18px;height:18px}
+.top3{border:1px solid var(--rule);background:var(--card);padding:16px 18px;margin-top:14px}
+.top3 h3{margin:0 0 4px;font-size:22px;letter-spacing:.08em;color:var(--accent)}
+.top3 .top3-sub{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0 0 10px;line-height:1.6}
+.top3-item{display:grid;grid-template-columns:52px 1fr;gap:12px;width:100%;text-align:left;padding:12px 2px;border-top:1px dotted var(--thin);align-items:start}
+.top3-item .glyph{font-size:36px;line-height:1.15;text-align:center}
+.top3-item h4{margin:0 0 4px;font-size:19px}
+.top3-item p{margin:0;font-size:15.5px;line-height:1.75}
+.top3-item:active h4{color:var(--accent)}
+.top3-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.top3-actions .share-btn{background:var(--accent);color:var(--on-accent)}
+.top3-actions .share-btn.ghost{background:var(--paper);color:var(--accent)}
+.top3-preview{display:none;margin-top:14px}
+.top3-preview.open{display:block}
+.top3-preview canvas{width:100%;max-width:420px;height:auto;display:block;margin:0 auto;border:1px solid var(--thin);background:#fff}
+.toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:var(--accent);color:var(--on-accent);font-family:var(--sans);font-size:14.5px;font-weight:700;
+  padding:12px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;max-width:92vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
 <body>
@@ -325,6 +373,8 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
     天氣來源：香港天文台；農曆、干支與星象見「天氣 · 天象」版。<br>十二星座運勢版分當日運勢（2026年12月16日）與每月運勢（2026年12月1日至12月31日），每月運勢以上升星座配合整宮制解讀，個人運勢請以個人星盤為準；八字運勢版按日主分類，個人運勢請以個人命盤的喜用神為準。
   </footer>
 </div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="大圖檢視">
   <div class="lb-top"><span>大圖檢視 · 再按圖片可放大／縮小</span><button id="lbClose" aria-label="關閉大圖">×</button></div>
@@ -759,6 +809,120 @@ var WA_DAILY_TEXT = "想知道今日天象對你的影響？歡迎預約查詢�
 var WA_MONTHLY_TEXT = "想知道你個人的當月運勢？歡迎預約查詢個人化運勢解析→";
 var WA_BAZI_TEXT = "想知道今日流日對你的影響？歡迎預約查詢個人化運勢解析→";
 
+/* ===== 分享、直達連結、流量追蹤 =====
+   每日更新時只需改 EDITION_DATE / EDITION_CAMPAIGN 同下面 TOP3，其餘自動跟住變。
+   星座直達連結格式：https://stardecoding.woodspark-studio.com/#libra（天秤座今日運勢）
+   每月運勢直達：#libra-monthly；版面直達：#astro #bazi #book #about #sky 等。 */
+var SITE_URL = "https://stardecoding.woodspark-studio.com/";
+var EDITION_DATE = "2026年12月16日";
+var EDITION_CAMPAIGN = "daily-20261216";
+var SIGN_SLUGS = ["aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"];
+
+/* 流量追蹤：分清讀者由 Threads／IG／WhatsApp 定其他渠道入嚟。
+   分享按鈕產生的連結已自動帶 utm_source（whatsapp／threads／copy／share）；
+   自己出帖時亦可加：Threads 帖尾連結加 ?utm_source=threads&utm_medium=social，
+   IG bio 連結加 ?utm_source=instagram&utm_medium=social，
+   WhatsApp 廣播連結加 ?utm_source=whatsapp&utm_medium=social。
+   填入 GA4 評估 ID（格式 G-XXXXXXXXXX）即開始收集 page_view／share_click／
+   sign_view／top3_download 事件，並以 traffic_source 分渠道；未填 ID 時
+   事件只會排入 dataLayer，唔會載入任何外部追蹤程式。 */
+var GA4_ID = "";
+window.dataLayer = window.dataLayer || [];
+function detectTrafficSource(){
+  try{
+    var q = new URLSearchParams(location.search);
+    var utm = (q.get("utm_source")||"").toLowerCase();
+    if(utm==="ig") utm="instagram";
+    if(utm==="wa") utm="whatsapp";
+    if(utm) return utm;
+    var ref = document.referrer || "";
+    if(/threads\.(net|com)/.test(ref)) return "threads";
+    if(/instagram\.com/.test(ref)) return "instagram";
+    if(/whatsapp\.com|wa\.me/.test(ref)) return "whatsapp";
+    if(/facebook\.com/.test(ref)) return "facebook";
+    if(/google\./.test(ref)) return "google";
+    if(ref) return "referral";
+  }catch(e){}
+  return "direct";
+}
+var TRAFFIC_SOURCE = detectTrafficSource();
+function track(eventName, params){
+  var payload = {event:eventName, traffic_source:TRAFFIC_SOURCE, edition:EDITION_CAMPAIGN};
+  if(params) for(var k in params) payload[k]=params[k];
+  window.dataLayer.push(payload);
+  if(window.gtag) window.gtag("event", eventName, payload);
+}
+if(GA4_ID){
+  var gaScript = document.createElement("script");
+  gaScript.async = true;
+  gaScript.src = "https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(GA4_ID);
+  document.head.appendChild(gaScript);
+  window.gtag = function(){ window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", GA4_ID, {traffic_source:TRAFFIC_SOURCE});
+}
+
+function shareUrl(slug, channel, monthly){
+  return SITE_URL+"?utm_source="+channel+"&utm_medium=social&utm_campaign="+EDITION_CAMPAIGN
+    +"&utm_content="+slug+(monthly?"-monthly":"")+"#"+slug+(monthly?"-monthly":"");
+}
+function showToast(msg){
+  var t=document.getElementById("toast");
+  t.textContent=msg; t.className="toast show";
+  clearTimeout(showToast._timer);
+  showToast._timer=setTimeout(function(){ t.className="toast"; },2600);
+}
+function copyText(text, doneMsg){
+  function fallback(){
+    var ta=document.createElement("textarea");
+    ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); showToast(doneMsg); }
+    catch(e){ showToast("複製唔到，請長按連結手動複製"); }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ showToast(doneMsg); }, fallback);
+  } else fallback();
+}
+/* 每個星座運勢下面的「分享俾朋友」行：原生分享／WhatsApp／Threads／複製直達連結 */
+function shareRowHTML(kind, i){
+  var monthly = kind==="monthly";
+  var slug = SIGN_SLUGS[i];
+  var name = monthly ? MONTHLY[i].n : DAILY[i][1];
+  var glyph = monthly ? MONTHLY[i].g : DAILY[i][0];
+  var title = glyph+" "+name+(monthly?" 12月運勢":"今日運勢（"+EDITION_DATE+"）");
+  var excerpt = monthly ? MONTHLY[i].focus : DAILY[i][2].slice(0,46)+"……";
+  function textFor(channel){ return title+"\n"+excerpt+"\n全文同其餘星座運勢："+shareUrl(slug,channel,monthly); }
+  return '<div class="share-row">'
+    +'<button class="share-btn" data-share-action="native" data-kind="'+kind+'" data-sign="'+i+'" aria-label="分享'+name+'運勢俾朋友">分享俾朋友</button>'
+    +'<a class="share-btn" data-share-action="whatsapp" data-kind="'+kind+'" data-sign="'+i+'" target="_blank" rel="noopener" aria-label="用 WhatsApp 分享'+name+'運勢" href="https://wa.me/?text='+encodeURIComponent(textFor("whatsapp"))+'">WhatsApp</a>'
+    +'<a class="share-btn" data-share-action="threads" data-kind="'+kind+'" data-sign="'+i+'" target="_blank" rel="noopener" aria-label="用 Threads 分享'+name+'運勢" href="https://www.threads.net/intent/post?text='+encodeURIComponent(textFor("threads"))+'">Threads</a>'
+    +'<button class="share-btn" data-share-action="copy" data-kind="'+kind+'" data-sign="'+i+'" aria-label="複製'+name+'運勢直達連結">複製連結</button>'
+    +'</div>';
+}
+document.addEventListener("click", function(e){
+  var el = e.target.closest ? e.target.closest("[data-share-action]") : null;
+  if(!el) return;
+  var action=el.dataset.shareAction, kind=el.dataset.kind, i=+el.dataset.sign;
+  var monthly = kind==="monthly", slug=SIGN_SLUGS[i];
+  var name = monthly ? MONTHLY[i].n : DAILY[i][1];
+  var glyph = monthly ? MONTHLY[i].g : DAILY[i][0];
+  track("share_click",{channel:action, sign:slug, kind:kind});
+  if(action==="copy"){
+    copyText(shareUrl(slug,"copy",monthly), "已複製"+name+"直達連結，貼俾朋友就得");
+  } else if(action==="native"){
+    var url=shareUrl(slug,"share",monthly);
+    var text=glyph+" "+name+(monthly?" 12月運勢":"今日運勢（"+EDITION_DATE+"）")
+      +"\n"+(monthly?MONTHLY[i].focus:DAILY[i][2].slice(0,46)+"……");
+    if(navigator.share){
+      navigator.share({title:"每日新聞小報 · "+name+"運勢", text:text, url:url}).catch(function(){});
+    } else {
+      copyText(text+"\n"+url, "已複製分享文字同連結，貼俾朋友就得");
+    }
+  }
+});
+
 /* ===== 十二星座運勢 ===== */
 var DAILY_LEAD = "今日太陽與水星同在射手座，太陽與剛轉逆行的獅子座木星形成三分相，適合回顧長遠目標並調整步伐，不宜急於擴張。月亮全日停留雙魚座，與天蠍座金星三分、與處女座火星對分，感受與直覺敏銳，卻容易因細節挑剔或情緒化反應而與人摩擦。盈眉月漸近上弦，今日宜把想法落實為具體安排，同時為情緒留一點緩衝。";
 var DAILY = [
@@ -922,6 +1086,117 @@ task:"不要把所有責任攬在自己身上，懂得分工並非偷懶，而�
 yiji:"宜：爭取事業機會、重新規劃預算、為進修或旅行報名；忌：與伴侶爭執、同時承擔太多責任。",
 q:["你是否總是先答應幫忙，之後才發現自己的時間早已不夠用？","當感受說不出口的時候，你是否寧願自己猜測，也不願直接問清楚？"]}
 ];
+/* 今日最受影響三星座（每日按當日天象更新 sign 索引與 hook）：
+   月亮全日在雙魚座、對分處女座火星；金星在天蠍座與月亮三分。 */
+var TOP3 = [
+ {sign:11, hook:"月亮全日在你的星座，直覺與同理心特別強，感情與創作都容易打動人心；惟容易被批評刺痛，先深呼吸再回應。"},
+ {sign:5,  hook:"火星在你的星座對分月亮，行動力強卻容易因急躁與伴侶或合作夥伴爭執，先處理最棘手的任務再談感受。"},
+ {sign:7,  hook:"金星在你的星座，魅力與吸引力提升，感情與創作都容易有好回應；惟要避免控制慾與家庭角力。"}
+];
+function top3HTML(){
+  return '<section class="top3" aria-label="今日最受影響三星座">'
+    +'<h3>今日最受影響三星座</h3>'
+    +'<p class="top3-sub">'+EDITION_DATE+' · 月亮雙魚座對分處女座火星、金星天蠍座三分月亮。按星座直接睇今日運勢，或下載分享圖發 Threads／IG Story。</p>'
+    + TOP3.map(function(t){
+        var d=DAILY[t.sign];
+        return '<button class="top3-item" data-top3-sign="'+t.sign+'"><span class="glyph">'+d[0]+'</span>'
+          +'<span><h4>'+d[1]+'</h4><p>'+t.hook+'</p></span></button>';
+      }).join("")
+    +'<div class="top3-actions">'
+    +'<button class="share-btn" data-top3-download>下載分享圖（1080×1350）</button>'
+    +'<button class="share-btn ghost" data-top3-share>分享張圖俾朋友</button>'
+    +'</div>'
+    +'<div class="top3-preview open"><canvas id="top3Canvas" width="1080" height="1350" role="img" aria-label="今日最受影響三星座分享圖預覽：'+TOP3.map(function(t){return DAILY[t.sign][1]}).join("、")+'"></canvas></div>'
+    +'</section>';
+}
+function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines){
+  var lines=[], line="";
+  for(var i=0;i<text.length;i++){
+    var test=line+text[i];
+    if(ctx.measureText(test).width>maxWidth && line){ lines.push(line); line=text[i]; }
+    else line=test;
+  }
+  if(line) lines.push(line);
+  if(lines.length>maxLines){
+    lines=lines.slice(0,maxLines);
+    var last=lines[maxLines-1];
+    while(ctx.measureText(last+"…").width>maxWidth && last.length>1) last=last.slice(0,-1);
+    lines[maxLines-1]=last+"…";
+  }
+  lines.forEach(function(l){ ctx.fillText(l,x,y); y+=lineHeight; });
+  return y;
+}
+/* 每日自動生成分享圖：按當日 TOP3 數據即時繪製，唔使另外出圖 */
+function drawTop3(canvas){
+  var ctx=canvas.getContext("2d"), W=1080, H=1350;
+  var ink="#1e2a30", muted="#4d6472", accent="#005f73", card="#e8eef2", thin="#9db4c0";
+  var serif='"Noto Serif TC","Songti TC","PingFang TC",serif';
+  var sans='"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+  ctx.fillStyle="#ffffff"; ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle=accent; ctx.lineWidth=6; ctx.strokeRect(30,30,W-60,H-60);
+  ctx.strokeStyle=thin; ctx.lineWidth=2; ctx.strokeRect(46,46,W-92,H-92);
+  ctx.textAlign="center"; ctx.fillStyle=muted; ctx.font="700 30px "+sans;
+  ctx.fillText("香 港 · 每 日 早 上 7:30 出 版", W/2, 118);
+  ctx.fillStyle=ink; ctx.font="900 88px "+serif;
+  ctx.fillText("每日新聞小報", W/2, 218);
+  ctx.fillStyle=accent; ctx.font="700 34px "+serif;
+  ctx.fillText("Stardecoding Hong Kong News", W/2, 276);
+  ctx.strokeStyle=accent; ctx.lineWidth=3;
+  ctx.beginPath(); ctx.moveTo(340,306); ctx.lineTo(W-340,306); ctx.stroke();
+  ctx.fillStyle=accent; ctx.font="900 66px "+serif;
+  ctx.fillText("今日最受影響三星座", W/2, 392);
+  ctx.fillStyle=muted; ctx.font="700 32px "+sans;
+  ctx.fillText(EDITION_DATE, W/2, 442);
+  var y=478;
+  TOP3.forEach(function(t){
+    var d=DAILY[t.sign];
+    ctx.fillStyle=card; ctx.fillRect(90,y,W-180,228);
+    ctx.strokeStyle=thin; ctx.lineWidth=2; ctx.strokeRect(90,y,W-180,228);
+    ctx.textAlign="center"; ctx.fillStyle=accent; ctx.font="110px "+serif;
+    ctx.fillText(d[0], 185, y+138);
+    ctx.textAlign="left"; ctx.fillStyle=ink; ctx.font="900 52px "+serif;
+    ctx.fillText(d[1], 275, y+66);
+    ctx.font="34px "+sans; ctx.fillStyle=ink;
+    wrapCanvasText(ctx, t.hook, 275, y+114, W-275-115, 45, 3);
+    y+=228+20;
+  });
+  ctx.textAlign="center"; ctx.fillStyle=accent; ctx.font="700 34px "+sans;
+  ctx.fillText("每朝 7:30 更新 · stardecoding.woodspark-studio.com", W/2, y+34);
+  ctx.fillStyle=muted; ctx.font="30px "+sans;
+  ctx.fillText("Threads @stardecoding_mercury", W/2, y+82);
+}
+function top3Filename(){ return "今日最受影響三星座-"+EDITION_CAMPAIGN.replace("daily-","")+".png"; }
+function downloadTop3(){
+  var canvas=document.getElementById("top3Canvas");
+  if(!canvas) return;
+  drawTop3(canvas);
+  var a=document.createElement("a");
+  a.href=canvas.toDataURL("image/png");
+  a.download=top3Filename();
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  track("top3_download",{});
+  showToast("分享圖已下載，可以發 Threads／IG Story");
+}
+function shareTop3(){
+  var canvas=document.getElementById("top3Canvas");
+  if(!canvas) return;
+  drawTop3(canvas);
+  track("share_click",{channel:"top3-image", kind:"top3"});
+  if(canvas.toBlob && navigator.share && navigator.canShare){
+    canvas.toBlob(function(blob){
+      if(!blob){ downloadTop3(); return; }
+      var file=new File([blob], top3Filename(), {type:"image/png"});
+      if(navigator.canShare({files:[file]})){
+        navigator.share({files:[file],
+          title:"今日最受影響三星座",
+          text:"今日最受影響三星座（"+EDITION_DATE+"）："+TOP3.map(function(t){return DAILY[t.sign][1]}).join("、")
+            +"\n全文："+SITE_URL+"?utm_source=share&utm_medium=social&utm_campaign="+EDITION_CAMPAIGN+"&utm_content=top3#astro"
+        }).catch(function(){});
+      } else downloadTop3();
+    }, "image/png");
+  } else downloadTop3();
+}
+
 var astroMode = "daily", astroSign = 0;
 function astroSubtabs(){
 return '<nav class="subtabs" role="tablist" aria-label="運勢分類">'
@@ -932,9 +1207,11 @@ function renderAstro(){
 var view = document.getElementById("astroView"), html = astroSubtabs();
 if(astroMode==="daily"){
 html += '<div class="astro-lead"><h3>今日天象重點</h3><p>'+DAILY_LEAD+'</p></div>';
-html += DAILY.map(function(d){
-return '<div class="daily-sign"><h3><span class="glyph">'+d[0]+'</span>'+d[1]+'</h3>'
+html += top3HTML();
+html += DAILY.map(function(d,i){
+return '<div class="daily-sign" id="sign-'+SIGN_SLUGS[i]+'" data-daily-sign="'+i+'"><h3><span class="glyph">'+d[0]+'</span>'+d[1]+'</h3>'
 +'<p class="fortune">'+d[2]+'</p>'
++shareRowHTML("daily",i)
 +'<p class="cta-line">'+waPlain(WA_DAILY_TEXT)+'</p></div>';
 }).join("");
 } else if(astroMode==="monthly"){
@@ -968,21 +1245,31 @@ html += '<div class="sign-detail">'
 +'<div class="barnum"><h4>或 許 你 也 想 問</h4>'
 + m.q.map(function(q){ return '<p class="q">'+q+'</p>';}).join("")
 +waCta(WA_MONTHLY_TEXT)+'</div>'
++shareRowHTML("monthly",astroSign)
 +'<div class="sign-nav"><button id="astroPrev">← 上一星座：'+prev.n+'</button>'
 +'<button id="astroNext">下一星座：'+next.n+' →</button></div></div>';
 }
 view.innerHTML = html;
+var top3Canvas=document.getElementById("top3Canvas");
+if(top3Canvas) drawTop3(top3Canvas);
+Array.prototype.forEach.call(view.querySelectorAll("[data-top3-sign]"),function(b){
+b.addEventListener("click",function(){ focusDailySign(+b.dataset.top3Sign); });
+});
+var dl=view.querySelector("[data-top3-download]");
+if(dl) dl.addEventListener("click",downloadTop3);
+var sh=view.querySelector("[data-top3-share]");
+if(sh) sh.addEventListener("click",shareTop3);
 Array.prototype.forEach.call(view.querySelectorAll(".subtabs button"),function(b){
-b.addEventListener("click",function(){ astroMode=b.dataset.mode; renderAstro();});
+b.addEventListener("click",function(){ astroMode=b.dataset.mode; setHash(astroMode==="daily"?"astro":"monthly"); renderAstro();});
 });
 Array.prototype.forEach.call(view.querySelectorAll(".sign-card"),function(b){
-b.addEventListener("click",function(){ astroSign=+b.dataset.sign; astroMode="sign"; renderAstro(); view.scrollIntoView();});
+b.addEventListener("click",function(){ astroSign=+b.dataset.sign; astroMode="sign"; setHash(SIGN_SLUGS[astroSign]+"-monthly"); renderAstro(); view.scrollIntoView();});
 });
 var back=document.getElementById("astroBack");
-if(back) back.addEventListener("click",function(){ astroMode="monthly"; renderAstro(); view.scrollIntoView();});
+if(back) back.addEventListener("click",function(){ astroMode="monthly"; setHash("monthly"); renderAstro(); view.scrollIntoView();});
 var pv=document.getElementById("astroPrev"), nx=document.getElementById("astroNext");
-if(pv) pv.addEventListener("click",function(){ astroSign=(astroSign+11)%12; renderAstro(); view.scrollIntoView();});
-if(nx) nx.addEventListener("click",function(){ astroSign=(astroSign+1)%12; renderAstro(); view.scrollIntoView();});
+if(pv) pv.addEventListener("click",function(){ astroSign=(astroSign+11)%12; setHash(SIGN_SLUGS[astroSign]+"-monthly"); renderAstro(); view.scrollIntoView();});
+if(nx) nx.addEventListener("click",function(){ astroSign=(astroSign+1)%12; setHash(SIGN_SLUGS[astroSign]+"-monthly"); renderAstro(); view.scrollIntoView();});
 }
 
 
@@ -1205,14 +1492,260 @@ document.getElementById("lbClose").addEventListener("click",closeLightbox);
 lbImg.addEventListener("click",function(){ lbImg.className = lbImg.className==="zoomed" ? "" : "zoomed"; });
 document.getElementById("lbStage").addEventListener("click",function(e){ if(e.target===this) closeLightbox(); });
 document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeLightbox(); });
+/* ===== 版面切換與直達連結路由 ===== */
+function setHash(h){ try{ history.replaceState(null,"","#"+h); }catch(e){} }
+function setTab(tab){
+  currentTab=tab;
+  Array.prototype.forEach.call(document.querySelectorAll(".tabs button"),function(x){
+    x.setAttribute("aria-selected", x.dataset.tab===tab ? "true":"false");
+  });
+  renderList();
+}
+function focusDailySign(i){
+  setHash(SIGN_SLUGS[i]);
+  track("sign_view",{sign:SIGN_SLUGS[i], kind:"daily"});
+  var el=document.querySelector('[data-daily-sign="'+i+'"]');
+  if(!el) return;
+  Array.prototype.forEach.call(document.querySelectorAll(".daily-sign.target"),function(x){ x.classList.remove("target"); });
+  el.classList.add("target");
+  setTimeout(function(){ el.scrollIntoView({block:"center"}); },60);
+}
+function applyRoute(){
+  var h=(location.hash||"").replace(/^#/,"").toLowerCase();
+  if(!h) return;
+  var monthly=false, slug=h;
+  if(/-monthly$/.test(h)){ monthly=true; slug=h.replace(/-monthly$/,""); }
+  var idx=SIGN_SLUGS.indexOf(slug);
+  if(idx>=0){
+    astroSign=idx;
+    astroMode=monthly?"sign":"daily";
+    setTab("astro");
+    if(monthly){
+      track("sign_view",{sign:slug, kind:"monthly"});
+      document.getElementById("astroView").scrollIntoView();
+    } else {
+      focusDailySign(idx);
+    }
+    return;
+  }
+  if(h==="monthly"){ astroMode="monthly"; setTab("astro"); return; }
+  if(["hk","int","threads","sky","astro","bazi","book","about"].indexOf(h)>=0){
+    if(h==="astro") astroMode="daily";
+    setTab(h);
+  }
+}
 Array.prototype.forEach.call(document.querySelectorAll(".tabs button"),function(b){
   b.addEventListener("click",function(){
-    currentTab=b.dataset.tab;
-    Array.prototype.forEach.call(document.querySelectorAll(".tabs button"),function(x){x.setAttribute("aria-selected", x===b ? "true":"false")});
-    renderList(); window.scrollTo(0,0);
+    if(b.dataset.tab==="astro") astroMode="daily";
+    setTab(b.dataset.tab);
+    setHash(b.dataset.tab);
+    window.scrollTo(0,0);
   });
 });
+window.addEventListener("hashchange",applyRoute);
 renderList();
+applyRoute();
+track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
 </script>
+
+<!-- stardecoding-share-tracking:start -->
+<style data-stardecoding-share>
+.share-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px;font-family:var(--sans)}
+.share-btn{appearance:none;border:1.5px solid var(--accent);background:var(--card);color:var(--accent);
+  border-radius:999px;padding:8px 14px;min-height:44px;font-size:14px;font-weight:700;cursor:pointer}
+.share-btn:active{background:var(--accent);color:var(--on-accent)}
+.share-btn.whatsapp{border-color:#1f7a4d;color:#17663f}
+.daily-sign{scroll-margin-top:18px;border-radius:4px}
+.daily-sign.deep-link-target{background:var(--card);box-shadow:0 0 0 10px var(--card)}
+.share-toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);
+  z-index:80;background:var(--accent);color:var(--on-accent);font-family:var(--sans);font-size:15px;font-weight:700;
+  padding:11px 18px;border-radius:999px;box-shadow:0 8px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:opacity .2s}
+.share-toast.show{opacity:1}
+</style>
+<script data-stardecoding-share>
+(function(){
+  "use strict";
+  var BASE = "https://stardecoding.woodspark-studio.com/";
+  var SIGNS = [
+    ["aries","白羊座"],["taurus","金牛座"],["gemini","雙子座"],["cancer","巨蟹座"],
+    ["leo","獅子座"],["virgo","處女座"],["libra","天秤座"],["scorpio","天蠍座"],
+    ["sagittarius","射手座"],["capricorn","摩羯座"],["aquarius","水瓶座"],["pisces","雙魚座"]
+  ];
+  var ALIASES = {"山羊座":"capricorn","上升摩羯座":"capricorn"};
+  SIGNS.forEach(function(s){ ALIASES[s[1]] = s[0]; ALIASES["上升"+s[1]] = s[0]; });
+  var params = new URLSearchParams(location.search);
+  var source = (params.get("utm_source") || "").toLowerCase();
+  if (!source && document.referrer) {
+    try {
+      var host = new URL(document.referrer).hostname.toLowerCase();
+      if (host.indexOf("threads") >= 0) source = "threads";
+      else if (host.indexOf("instagram") >= 0) source = "instagram";
+      else if (host.indexOf("facebook") >= 0) source = "facebook";
+      else if (host.indexOf("google") >= 0) source = "google";
+      else source = host;
+    } catch(e) {}
+  }
+  try {
+    if (source) sessionStorage.setItem("stardecoding_source", source);
+    else source = sessionStorage.getItem("stardecoding_source") || "direct";
+  } catch(e) { source = source || "direct"; }
+
+  window.stardecodingTrack = function(eventName, data){
+    data = data || {};
+    data.traffic_source = source;
+    data.page_path = location.pathname + location.search + location.hash;
+    try { if (window.gtag) window.gtag("event", eventName, data); } catch(e) {}
+    try { if (window.plausible) window.plausible(eventName, {props:data}); } catch(e) {}
+    try { if (window.umami && window.umami.track) window.umami.track(eventName, data); } catch(e) {}
+    try {
+      var endpoint = document.querySelector('meta[name="stardecoding-analytics-endpoint"]');
+      if (endpoint && endpoint.content && navigator.sendBeacon) {
+        navigator.sendBeacon(endpoint.content, JSON.stringify({event:eventName,data:data,at:new Date().toISOString()}));
+      }
+    } catch(e) {}
+  };
+  window.stardecodingTrack("page_view", {
+    utm_source: params.get("utm_source") || "",
+    utm_medium: params.get("utm_medium") || "",
+    utm_campaign: params.get("utm_campaign") || "",
+    referrer: document.referrer || ""
+  });
+
+  function editionDate(){
+    var m = document.title.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+    return m ? m[1]+"年"+m[2]+"月"+m[3]+"日" : "今日";
+  }
+  function signUrl(slug, mode, utmSource){
+    var u = new URL(BASE);
+    u.searchParams.set("tab","astro");
+    u.searchParams.set("mode",mode || "daily");
+    u.searchParams.set("sign",slug);
+    u.searchParams.set("utm_source",utmSource || "share");
+    u.searchParams.set("utm_medium","referral");
+    u.searchParams.set("utm_campaign",(mode === "monthly" ? "monthly" : "daily")+"_horoscope");
+    return u.toString();
+  }
+  function toast(msg){
+    var t = document.querySelector(".share-toast");
+    if (!t) { t = document.createElement("div"); t.className="share-toast"; document.body.appendChild(t); }
+    t.textContent = msg; t.classList.add("show");
+    setTimeout(function(){ t.classList.remove("show"); }, 2200);
+  }
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(text);
+    return new Promise(function(resolve,reject){
+      var ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); resolve(); } catch(e){ reject(e); }
+      ta.remove();
+    });
+  }
+  function shareSign(name, slug, mode){
+    var url = signUrl(slug, mode, "share");
+    var label = mode === "monthly" ? "每月運勢" : editionDate()+"運勢";
+    var text = name+"｜"+label+"｜Stardecoding Hong Kong News";
+    window.stardecodingTrack("share_click",{sign:slug,mode:mode,method:navigator.share ? "native" : "copy"});
+    if (navigator.share) {
+      navigator.share({title:text,text:text,url:url}).catch(function(){});
+    } else {
+      copyText(text+"\n"+url).then(function(){ toast("連結已複製，可以貼俾朋友"); })
+        .catch(function(){ window.prompt("複製呢條連結分享俾朋友", url); });
+    }
+  }
+  function addShareRow(container, name, slug, mode){
+    if (!container || container.querySelector(".share-row")) return;
+    var row = document.createElement("div"); row.className="share-row";
+    var share = document.createElement("button");
+    share.type="button"; share.className="share-btn"; share.textContent="分享俾朋友";
+    share.addEventListener("click",function(){ shareSign(name,slug,mode); });
+    var wa = document.createElement("a");
+    wa.className="share-btn whatsapp"; wa.textContent="WhatsApp 分享";
+    wa.target="_blank"; wa.rel="noopener";
+    var label = mode === "monthly" ? "每月運勢" : editionDate()+"運勢";
+    wa.href = "https://wa.me/?text=" + encodeURIComponent(name+"｜"+label+"\n"+signUrl(slug,mode,"whatsapp"));
+    wa.addEventListener("click",function(){ window.stardecodingTrack("share_click",{sign:slug,mode:mode,method:"whatsapp"}); });
+    var copy = document.createElement("button");
+    copy.type="button"; copy.className="share-btn"; copy.textContent="複製直達連結";
+    copy.addEventListener("click",function(){
+      copyText(signUrl(slug,mode,"copy_link")).then(function(){ toast("直達連結已複製"); });
+      window.stardecodingTrack("share_click",{sign:slug,mode:mode,method:"copy_link"});
+    });
+    row.appendChild(share); row.appendChild(wa); row.appendChild(copy);
+    container.appendChild(row);
+  }
+  function enhanceSigns(){
+    document.querySelectorAll(".daily-sign").forEach(function(el){
+      var h = el.querySelector("h3"); if (!h) return;
+      var name = h.textContent.replace(/[♈-♓︎️\s]/g,"");
+      var slug = ALIASES[name]; if (!slug) return;
+      el.id = "sign-"+slug; el.dataset.signSlug = slug;
+      addShareRow(el, name, slug, "daily");
+    });
+    document.querySelectorAll(".sign-detail").forEach(function(el){
+      var h = el.querySelector(".signtitle"); if (!h) return;
+      var name = h.textContent.replace(/[♈-♓︎️\s]/g,"");
+      var slug = ALIASES[name]; if (!slug) return;
+      el.id = "sign-"+slug+"-monthly"; el.dataset.signSlug = slug;
+      addShareRow(el, name, slug, "monthly");
+    });
+    document.querySelectorAll('a[href*="wa.me/85255754900"]').forEach(function(a){
+      if (a.dataset.sourceTagged) return;
+      a.dataset.sourceTagged = "1";
+      a.addEventListener("click",function(){ window.stardecodingTrack("booking_click",{link_text:a.textContent.trim().slice(0,80)}); });
+      if (source && source !== "direct") {
+        try {
+          var u = new URL(a.href), text = u.searchParams.get("text") || "";
+          if (text && text.indexOf("來源：") < 0) {
+            u.searchParams.set("text", text+"（來源："+source+"）"); a.href = u.toString();
+          }
+        } catch(e) {}
+      }
+    });
+  }
+  function clickTab(tab){
+    var b = document.querySelector('.tabs button[data-tab="'+tab+'"]');
+    if (b) b.click();
+    return !!b;
+  }
+  function openDeepLink(){
+    var hash = location.hash.replace(/^#/,"").split("/").filter(Boolean);
+    var tab = params.get("tab") || hash[0] || "";
+    var mode = params.get("mode") || hash[1] || "daily";
+    var sign = (params.get("sign") || hash[2] || "").toLowerCase();
+    if (!tab && sign) tab = "astro";
+    if (!tab) return;
+    if (!clickTab(tab)) return;
+    window.stardecodingTrack("deep_link_open",{tab:tab,mode:mode,sign:sign});
+    if (tab !== "astro") return;
+    setTimeout(function(){
+      enhanceSigns();
+      if (mode === "monthly") {
+        var monthlyBtn = document.querySelector('.subtabs button[data-mode="monthly"]');
+        if (monthlyBtn) monthlyBtn.click();
+        setTimeout(function(){
+          enhanceSigns();
+          var idx = SIGNS.findIndex(function(s){ return s[0] === sign; });
+          var cards = document.querySelectorAll(".sign-card");
+          if (idx >= 0 && cards[idx]) cards[idx].click();
+          setTimeout(enhanceSigns, 80);
+        }, 80);
+      } else if (sign) {
+        var el = document.getElementById("sign-"+sign);
+        if (el) {
+          el.classList.add("deep-link-target");
+          el.scrollIntoView({block:"start"});
+          setTimeout(function(){ el.classList.remove("deep-link-target"); }, 3500);
+        }
+      }
+    }, 80);
+  }
+  var observer = new MutationObserver(function(){ enhanceSigns(); });
+  observer.observe(document.body,{childList:true,subtree:true});
+  enhanceSigns();
+  openDeepLink();
+})();
+</script>
+<!-- stardecoding-share-tracking:end -->
+
 </body>
 </html>

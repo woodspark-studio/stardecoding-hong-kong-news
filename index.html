@@ -1887,7 +1887,7 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
 .share-btn.whatsapp{border-color:#1f7a4d;color:#17663f}
 .daily-sign{scroll-margin-top:18px;border-radius:4px}
 .daily-sign.deep-link-target{background:var(--card);box-shadow:0 0 0 10px var(--card)}
-.sign-card-wrap{display:flex;flex-direction:column;gap:8px}.sign-card-wrap .sign-card{flex:1}.sign-card-wrap .share-row{margin:0}.share-toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);
+.share-toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);
   z-index:80;background:var(--accent);color:var(--on-accent);font-family:var(--sans);font-size:15px;font-weight:700;
   padding:11px 18px;border-radius:999px;box-shadow:0 8px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:opacity .2s}
 .share-toast.show{opacity:1}
@@ -1978,6 +1978,11 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
   }
   function addShareRow(container, name, slug, mode){
     if (!container || container.querySelector(".share-row")) return;
+    // Builder already renders a tracked share row as a sibling inside
+    // .sign-card-wrap (monthly list); never add a second set beside it.
+    var wrap = container.closest ? container.closest(".sign-card-wrap") : null;
+    if (wrap && wrap.querySelector(".share-row")) return;
+    if (container.parentElement && container.parentElement.querySelector(":scope > .share-row")) return;
     var row = document.createElement("div"); row.className="share-row";
     var share = document.createElement("button");
     share.type="button"; share.className="share-btn"; share.textContent="分享俾朋友";
@@ -2016,7 +2021,12 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
       var name = h.textContent.replace(/[♈-♓︎️\s]/g,"");
       var slug = ALIASES[name]; if (!slug) return;
       card.dataset.shareEnhanced = "1";
+      // Monthly cards: builder's tracked share row is a sibling of the
+      // button inside .sign-card-wrap, not inside the button itself.
+      var existingWrap = card.closest ? card.closest(".sign-card-wrap") : null;
       if (card.querySelector(".share-row")) return;
+      if (existingWrap && existingWrap.querySelector(".share-row")) return;
+      if (card.parentElement && card.parentElement.querySelector(":scope > .share-row")) return;
       var wrap = document.createElement("div"); wrap.className = "sign-card-wrap";
       card.parentNode.insertBefore(wrap, card);
       wrap.appendChild(card);

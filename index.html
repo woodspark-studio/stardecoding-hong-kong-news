@@ -6,6 +6,9 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>每日新聞小報 Stardecoding Hong Kong News · 2027年1月2日</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" data-stardecoding-share>
+<meta http-equiv="Pragma" content="no-cache" data-stardecoding-share>
+<meta http-equiv="Expires" content="0" data-stardecoding-share>
 <meta name="description" content="太陽合水星，月亮全日在天蠍座；每朝7:30更新港聞、國際新聞、香港天氣、天象、十二星座當日／每月運勢和八字運勢，3分鐘看完今日香港和你的運勢。" data-stardecoding-share>
 <meta name="theme-color" content="#005f73" data-stardecoding-share>
 <link rel="canonical" href="https://stardecoding.woodspark-studio.com/" data-stardecoding-share>
@@ -179,13 +182,14 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
 .ganzhi{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
 .ganzhi span{font-family:var(--sans);font-size:13.5px;font-weight:700;border:1px solid var(--thin);background:var(--card);padding:6px 11px}
 .ganzhi b{color:var(--accent)}
-.sign-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
-.sign-card{border:1px solid var(--rule);background:var(--card);padding:16px 14px;text-align:left;width:100%}
-.sign-card .glyph{font-size:34px;line-height:1.1}
-.sign-card h3{margin:5px 0 4px;font-size:20px}
-.sign-card .en{font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;color:var(--muted)}
-.sign-card p{margin:7px 0 0;font-size:14px;line-height:1.65;color:var(--ink);opacity:.88}
-.sign-card .score{font-family:var(--sans);font-size:13px;color:var(--accent);font-weight:700;margin-top:9px}
+/* monthly signs: single full-width list, same as the daily list (no grid cells) */
+.sign-grid{display:block;margin-top:4px}
+.sign-card{border:0;background:transparent;padding:0;text-align:left;width:100%;cursor:pointer}
+.sign-card .glyph{font-size:26px;margin-right:6px}
+.sign-card h3{margin:0 0 6px;font-size:21px;letter-spacing:.05em}
+.sign-card .en{font-family:var(--sans);font-size:11.5px;font-weight:400;letter-spacing:.14em;color:var(--muted);margin-left:4px}
+.sign-card p{margin:0;font-size:16.5px;line-height:1.9;color:var(--ink)}
+.sign-card .score{font-family:var(--sans);font-size:14px;color:var(--accent);font-weight:700;margin-top:8px}
 .sign-card:active h3{color:var(--accent)}
 .sign-detail{padding-top:6px}
 .sign-detail h3.signtitle{font-size:clamp(27px,6vw,38px);margin:8px 0 4px;line-height:1.3}
@@ -259,9 +263,8 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
   .book-btn{margin-top:4px}
   .tabs button{flex:1 1 30%;font-size:14px;padding:11px 2px}
   .subtabs button{font-size:14.5px}
-  .sign-grid{grid-template-columns:1fr 1fr;gap:10px}
   .fortune-row{grid-template-columns:66px 1fr;gap:10px}
-  .daily-sign p.fortune,.fortune-row p{font-size:15.5px}
+  .daily-sign p.fortune,.fortune-row p,.sign-card p{font-size:15.5px}
 }
 /* tidy tab bar: equal cells with aligned hairlines at every width */
 .tabs{display:grid;grid-template-columns:repeat(8,1fr);gap:1px;background:var(--thin)}
@@ -296,11 +299,9 @@ footer{margin-top:34px;border-top:4px double var(--rule);padding-top:12px;font-f
   text-decoration:none;border-radius:999px;cursor:pointer}
 .share-btn:active{background:var(--accent);color:var(--on-accent)}
 .share-btn .soc-icon{width:18px;height:18px}
-/* monthly cards carry the same share row as the daily list */
-.sign-card-wrap{display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--card)}
-.sign-card-wrap .sign-card{flex:1;border:0;background:transparent}
-.sign-card-wrap .share-row{gap:6px;margin-top:0;padding:12px 10px;border-top:1px dotted var(--thin)}
-.sign-card-wrap .share-btn{flex:1 1 44%;justify-content:center;max-width:100%;padding:8px 4px;font-size:12.5px;white-space:nowrap}
+/* each monthly sign is one full-width row like .daily-sign, with exactly
+   one share row (分享俾朋友／WhatsApp／Threads／複製連結) under it */
+.sign-card-wrap{display:block;padding:16px 2px;border-bottom:1px solid var(--thin)}
 .top3{border:1px solid var(--rule);background:var(--card);padding:16px 18px;margin-top:14px}
 .top3 h3{margin:0 0 4px;font-size:22px;letter-spacing:.08em;color:var(--accent)}
 .top3 .top3-sub{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0 0 10px;line-height:1.6}
@@ -1523,8 +1524,8 @@ html += '<div class="astro-lead"><h3>十二星座運勢 2027年1月</h3>'
 +'<h3 class="monthly-signs-heading">👇 十二星座運勢</h3>'
 +'<div class="sign-grid">'
 + MONTHLY.map(function(m,i){
-return '<div class="sign-card-wrap"><button class="sign-card" data-sign="'+i+'" aria-label="查看'+m.n+'1月運勢內容"><span class="glyph">'+m.g+'</span>'
-+'<h3>'+m.n+'</h3><span class="en">'+m.en+'</span><p>'+m.focus+'</p>'
+return '<div class="sign-card-wrap"><button class="sign-card" data-sign="'+i+'" aria-label="查看'+m.n+'1月運勢內容">'
++'<h3><span class="glyph">'+m.g+'</span>'+m.n+' <span class="en">'+m.en+'</span></h3><p>1月運勢重點：'+m.focus+'</p>'
 +'<div class="score">1月運勢評分 '+m.score.toFixed(1)+'／5 · 查看全文 →</div></button>'
 +shareRowHTML("monthly",i)+'</div>';
 }).join("")
@@ -2107,6 +2108,10 @@ track("page_view",{route:(location.hash||"#hk"), source:TRAFFIC_SOURCE});
   observer.observe(document.body,{childList:true,subtree:true});
   enhanceSigns();
   openDeepLink();
+  // Always fetch the newest edition: network-first service worker (sw.js).
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("/sw.js").then(function(reg){ reg.update(); }).catch(function(){});
+  }
 })();
 </script>
 <!-- stardecoding-share-tracking:end -->
